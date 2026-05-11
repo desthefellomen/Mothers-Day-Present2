@@ -3,6 +3,42 @@ import java.util.Scanner;
 public class Main {
     public static void main(String[] args){
         Scanner kb = new Scanner(System.in);
+        //Don't look at this!!!
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
         System.out.print("""
                          __       __
                        ,     '_'     ,
